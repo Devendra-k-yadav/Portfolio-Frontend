@@ -1,6 +1,7 @@
 .ai-floating-button {
   position: fixed;
-  right: 58px;
+  left: 58px;
+  right: auto;
   bottom: 20px;
 
   width: 58px;
@@ -43,7 +44,8 @@
 .ai-floating-label {
   position: absolute;
 
-  right: 70px;
+  left: 70px;
+  right: auto;
 
   padding: 7px 11px;
 
@@ -432,7 +434,8 @@
   /* 1. Floating Button Fix - Always Visible & Fully Clickable */
   .ai-floating-button {
     position: fixed !important;
-    right: 20px !important;
+    left: 20px !important;
+    right: auto !important;
     bottom: 24px !important;
     width: 54px !important;
     height: 54px !important;
