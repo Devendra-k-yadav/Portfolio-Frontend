@@ -23,6 +23,10 @@ body {
   overflow-x: hidden;
 }
 
+html {
+  overflow-x: clip;
+}
+
 body::before {
   background-image: radial-gradient(#8fdcff 1px, transparent 1px);
   background-size: 110px 110px;
@@ -1047,6 +1051,25 @@ h2 {
 }
 
 @media (max-width: 760px) {
+  .container > *,
+  .hero-grid > *,
+  .about-grid > *,
+  .experience-layout > *,
+  .projects > *,
+  .services > *,
+  .lower-grid > *,
+  .get-in-touch > *,
+  .footer-grid > * {
+    min-width: 0;
+  }
+
+  .contact-details,
+  .footer-brand,
+  .footer-col,
+  .footer-bottom {
+    overflow-wrap: anywhere;
+  }
+
   .nav-links {
     background: rgba(2, 10, 32, 0.98);
     border: 1px solid var(--line);
