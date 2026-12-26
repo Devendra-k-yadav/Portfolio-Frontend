@@ -6,23 +6,49 @@ const ExperienceTimeline = () => (
 
       <div className="timeline-item">
         <span className="timeline-dot" />
-        <h3>Full Stack / MERN Developer</h3>
-        <div className="timeline-meta">Axonaio technologies pvt ltd</div>
-        <p>
-          Built reusable frontend components, backend APIs, authentication
-          flows, role-based access control and data-driven interfaces with a
-          focus on maintainability and production-ready practices.
-        </p>
+        <h3>Full-Stack / MERN Developer</h3>
+        <div className="timeline-meta">
+          <span>Axonaio Technologies Pvt. Ltd.</span>
+          <span className="timeline-period">
+            <time dateTime="2025-03">Mar 2025</time> – Present
+            {/* <span aria-hidden="true">·</span>
+            Hyderabad */}
+          </span>
+        </div>
+        <ul>
+          <li>
+            Delivered full-stack product features across React interfaces,
+            Node.js APIs, and data-driven application workflows.
+          </li>
+          <li>
+            Implemented reusable components, authentication, and role-based
+            access control with a focus on maintainability and production
+            readiness.
+          </li>
+        </ul>
       </div>
       <div className="timeline-item">
         <span className="timeline-dot" />
-        <h3> Web Developer</h3>
-        <div className="timeline-meta">SM web solutions Pvt. Ltd.</div>
-        <p>
-          Developed and maintained web applications using React.js, Redux,
-          Node.js, Express.js and MongoDB. Worked across UI development, REST
-          API integration, authentication, debugging and feature delivery.
-        </p>
+        <h3>Web Developer</h3>
+        <div className="timeline-meta">
+          <span>SM Web Solutions Pvt. Ltd.</span>
+          <span className="timeline-period">
+            <time dateTime="2024-04">Apr 2024</time> –
+            <time dateTime="2025-02">Feb 2025</time>
+            <span aria-hidden="true">·</span>
+            Delhi
+          </span>
+        </div>
+        <ul>
+          <li>
+            Developed and maintained web application features using React.js,
+            Redux, Node.js, Express.js, and MongoDB.
+          </li>
+          <li>
+            Delivered UI updates and REST API integrations, implemented
+            authentication flows, and resolved application issues.
+          </li>
+        </ul>
       </div>
       
     </div>

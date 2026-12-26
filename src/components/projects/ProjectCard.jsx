@@ -27,6 +27,21 @@ const ProjectCard = ({ project, index }) => {
             </span>
           ))}
         </div>
+        <details className="project-case-study">
+          <summary>Case Study</summary>
+          <div className="project-case-study-content">
+            <h4>Your Role</h4>
+            <p>{project.role}</p>
+            <h4>Key Features</h4>
+            <ul>
+              {project.features.map((feature) => (
+                <li key={feature}>{feature}</li>
+              ))}
+            </ul>
+            <h4>Architecture Overview</h4>
+            <p>{project.architecture}</p>
+          </div>
+        </details>
         <div className="project-links">
           {project.liveUrl && (
             <a href={project.liveUrl} target="_blank" rel="noreferrer">
@@ -35,7 +50,7 @@ const ProjectCard = ({ project, index }) => {
           )}
           {project.githubUrl && (
             <a href={project.githubUrl} target="_blank" rel="noreferrer">
-              GitHub ↗
+              GitHub Repository ↗
             </a>
           )}
         </div>

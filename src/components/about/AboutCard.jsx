@@ -7,9 +7,9 @@ const AboutCard = () => (
     </Reveal>
     <Reveal className="card">
       <p>
-        I&apos;m a passionate MERN Stack Developer with 2+ years of hands-on
-        experience in building modern web applications. I love solving complex
-        problems, learning new technologies and creating user-friendly products.
+        I&apos;m a Full-Stack Developer with 2+ years of professional experience in building modern, scalable and user-focused web applications. My expertise includes frontend development, backend API engineering, database management, authentication systems and third-party integrations.
+
+I also work on AI-powered application features, integrating generative AI APIs into practical web products. I focus on writing maintainable code, solving real-world problems and building reliable application architectures.
       </p>
       <div className="about-list">
         {[

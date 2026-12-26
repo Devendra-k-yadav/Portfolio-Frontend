@@ -11,8 +11,7 @@ const Hero = () => {
             <span className="dot" /> Available for opportunities
           </div>
           <h1 className="hero-title">
-            Full-Stack
-            <span className="gradient"> Developer.</span>
+            Full-Stack <span className="gradient">Developer.</span>
           </h1>
           <p className="hero-specialty">
             MERN Stack Developer <span aria-hidden="true">·</span> AI Enthusiast
@@ -42,7 +41,7 @@ const Hero = () => {
               View My Work ↗
             </a>
             <a className="btn btn-secondary" href="#contact">
-              Contact Me
+              Hire Me
             </a>
             <a
               className="btn btn-resume"
