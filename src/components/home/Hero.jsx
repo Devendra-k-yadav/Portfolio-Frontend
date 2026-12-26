@@ -23,6 +23,7 @@ const Hero = () => {
               "Express.js",
               "MongoDB",
               "JavaScript",
+              "TypeScript",
               "HTML5",
               "CSS3",
               "AWS S3",

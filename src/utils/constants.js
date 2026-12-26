@@ -4,6 +4,7 @@ const skillGroups = [
     [
       "React.js",
       "JavaScript",
+      "TypeScript",
       "Redux Toolkit",
       "HTML5",
       "CSS3",
