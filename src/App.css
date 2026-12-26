@@ -11,7 +11,7 @@
   --purple: #b542ff;
   --pink: #ff45d4;
   --green: #20e49a;
-  --max: 980px;
+  --max: 1240px;
   --shadow: 0 0 35px rgba(0, 169, 255, 0.12);
 }
 
@@ -169,7 +169,7 @@ body::before {
 
 .container {
   margin: auto;
-  width: min(var(--max), 90%);
+  width: min(var(--max), calc(100% - 32px));
 }
 .nav {
   background: rgba(2, 10, 32, 0.78);
@@ -184,7 +184,7 @@ body::before {
   position: fixed;
   top: 12px;
   transform: translateX(-50%);
-  width: 90%;
+  width: calc(100% - 32px);
   z-index: 10;
 }
 .nav-inner {
@@ -531,6 +531,11 @@ h2 {
   gap: 9px 20px;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   margin-top: 20px;
+}
+.about-details-extra {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
 }
 .about-item {
   background: rgba(8, 31, 72, 0.62);

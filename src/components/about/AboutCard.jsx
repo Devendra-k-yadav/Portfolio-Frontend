@@ -26,27 +26,27 @@ const AboutCard = () => (
           </div>
         ))}
       </div>
-    </Reveal>
-    <Reveal className="card delay-1">
-      <p>
-        I also work with modern development and delivery tools including Git,
-        GitHub, Postman, Docker, CI/CD concepts and cloud deployment workflows.
-        I use AI coding tools to improve productivity while keeping engineering
-        decisions and code quality under control.
-      </p>
-      <div className="skills about-skills">
-        {[
-          "Clean Architecture",
-          "REST APIs",
-          "Authentication",
-          "RBAC",
-          "Responsive UI",
-          "Performance",
-        ].map((skill) => (
-          <span className="skill" key={skill}>
-            {skill}
-          </span>
-        ))}
+      <div className="about-details-extra">
+        <p>
+          I also work with modern development and delivery tools including Git,
+          GitHub, Postman, Docker, CI/CD concepts and cloud deployment workflows.
+          I use AI coding tools to improve productivity while keeping engineering
+          decisions and code quality under control.
+        </p>
+        <div className="skills about-skills">
+          {[
+            "Clean Architecture",
+            "REST APIs",
+            "Authentication",
+            "RBAC",
+            "Responsive UI",
+            "Performance",
+          ].map((skill) => (
+            <span className="skill" key={skill}>
+              {skill}
+            </span>
+          ))}
+        </div>
       </div>
     </Reveal>
   </div>
